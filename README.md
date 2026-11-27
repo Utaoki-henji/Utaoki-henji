@@ -2,25 +2,19 @@
 
 ## 🌟 About Me 关于我
 
-- 🔭 I’m currently working on **open-source projects** and exploring new technologies.
-- 🌱 I’m constantly learning **programming languages**, **frameworks**, and **tools** to improve my skills.
-- 💬 Feel free to ask me about **software development**, **algorithms**, or any tech-related topics.
-- ⚡ Fun fact: I love solving problems and creating innovative solutions.
-
 ---
 
 ## 🚀 Skills 技能
 
-- **Languages**: Python, JavaScript, Java, C++  
-- **Frameworks**: React, Node.js, Spring Boot  
-- **Tools**: Git, Docker, Kubernetes  
+
+- **Tools**:https://github.com/Utaoki-henji/dsh-plugin-big-fat-fish
 
 ---
 
 ## 📫 Contact Me 联系我
 
 - **GitHub**: [Utaoki-henji](https://github.com/Utaoki-henji)  
-- **Email**: [your-email@example.com](mailto:your-email@example.com)  
+- **Email**: [julys08@163.com](mailto:julys08@163.com)  
 
 ---
 
