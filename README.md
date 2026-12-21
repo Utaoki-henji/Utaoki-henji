@@ -1,16 +1,18 @@
 
-## 🌟 About Me 关于我
+## 🌟 身份卡
 
-**身份卡**
+-Java全栈开发工程师、产品、项目
 
 - 兮饭 本兮味的紫诏
 
 - 无限暖暖喵星图项目贡献者
 
+- warframe玩家、无限暖暖玩家
+
 
 ## 🚀 Skills 技能
 
-
+DeepSeek harness可用的黑盒测试插件
 - **Tools**:https://github.com/Utaoki-henji/dsh-plugin-big-fat-fish
 
 ---
