@@ -12,8 +12,8 @@
 
 ## 🚀 Skills 技能
 
-DeepSeek harness可用的黑盒测试插件
-- **Tools**:https://github.com/Utaoki-henji/dsh-plugin-big-fat-fish
+DeepSeek harness可用的黑盒测试插件，自用的插件开源分享一下，仅支持黑盒与UI自动化，不支持白盒，也不计划做。
+- **Tools**:[测试工程师大肥鱼](https://github.com/Utaoki-henji/dsh-plugin-big-fat-fish)
 
 ---
 
